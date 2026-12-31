@@ -1,228 +1,34 @@
-# New-year
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>A Little Surprise 💗</title>
-
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 Recap Maker</title>
 <style>
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: 'Trebuchet MS', sans-serif;
-  background: #ffe1ec;
-  color: #9b426b;
-  text-align: center;
-}
-
-.page {
-  min-height: 100vh;
-  display: none;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 25px;
-}
-
-.page.active {
-  display: flex;
-}
-
-h1 { font-size: 30px; }
-
-p {
-  font-size: 17px;
-  line-height: 1.6;
-}
-
-.sticker {
-  font-size: 90px;
-  margin: 15px;
-}
-
-input {
-  padding: 15px;
-  width: 180px;
-  border: 2px solid #f3a3c1;
-  border-radius: 15px;
-  text-align: center;
-  font-size: 22px;
-  letter-spacing: 8px;
-  outline: none;
-}
-
-button {
-  background: #f18db3;
-  color: white;
-  border: none;
-  border-radius: 25px;
-  padding: 13px 28px;
-  font-size: 16px;
-  margin: 10px;
-  cursor: pointer;
-  box-shadow: 0 4px 8px #d78aa5;
-}
-
-button:hover {
-  background: #e66f9f;
-}
-
-.message {
-  background: #fff5f8;
-  border-radius: 25px;
-  padding: 25px;
-  max-width: 400px;
-  box-shadow: 0 5px 20px #eeb5ca;
-}
-
-.small {
-  font-size: 13px;
-  color: #b76b8b;
-}
-</style>
-</head>
-
-<body>
-
-<!-- PAGE 1: PASSWORD -->
-<div class="page active" id="page1">
-  <div class="sticker">🎀🐱</div>
-  <h1>Hey You! 💗</h1>
-
-  <div class="message">
-    <h3>A little surprise awaits...</h3>
-    <p>Enter our secret 4-digit password!</p>
-
-    <input type="password"
-      id="password"
-      maxlength="4"
-      inputmode="numeric"
-      placeholder="••••">
-
-    <br>
-    <button onclick="unlock()">Unlock 💌</button>
-    <p class="small" id="error"></p>
-  </div>
-</div>
-
-<!-- PAGE 2: QUESTION -->
-<div class="page" id="page2">
-  <div class="sticker">🐱💕</div>
-  <h1>One Question!</h1>
-
-  <div class="message">
-    <h2>Do you love me? 🥺</h2>
-    <p>Think carefully before answering!</p>
-
-    <button onclick="showPage('page3')">YES 💗</button>
-    <button onclick="showPage('page4')">NO 🙄</button>
-  </div>
-</div>
-
-<!-- PAGE 3: YES -->
-<div class="page" id="page3">
-  <div class="sticker">🥹💗</div>
-
-  <div class="message">
-    <h1>I KNEW IT!!</h1>
-    <p>You just made me the happiest person ever! 🥰</p>
-    <h2>Sending you a million hugs! 🤗</h2>
-
-    <button onclick="showPage('page5')">Continue 💌</button>
-  </div>
-</div>
-
-<!-- PAGE 4: NO -->
-<div class="page" id="page4">
-  <div class="sticker">😾💢</div>
-
-  <div class="message">
-    <h1>EXCUSE ME?! 😭</h1>
-    <p>Are you seriously choosing NO?</p>
-    <h3>Try that answer again! 😤</h3>
-
-    <button onclick="showPage('page2')">
-      Okay fine, YES! 💗
-    </button>
-  </div>
-</div>
-
-<!-- PAGE 5: CUTE MESSAGE -->
-<div class="page" id="page5">
-  <div class="sticker">🐻💞</div>
-
-  <div class="message">
-    <h1>Listen, My Favourite Person!</h1>
-
-    <p>
-      You are my favourite notification,
-      my happiest thought and my
-      sweetest little distraction. 💗
-    </p>
-
-    <p>I'm so lucky to have you! 🥹</p>
-
-    <button onclick="showPage('page6')">
-      One Last Thing... 🎀
-    </button>
-  </div>
-</div>
-
-<!-- PAGE 6: FINAL SURPRISE -->
-<div class="page" id="page6">
-  <div class="sticker">💗🐱💗</div>
-
-  <div class="message">
-    <h1>I LOVE YOU! 💋</h1>
-    <h2>Forever and Always ♾️</h2>
-
-    <p>
-      No matter what, you will always
-      have a special place in my heart.
-    </p>
-
-    <h2>MWAHHH! 😚💕</h2>
-    <p>Made with lots of love 🎀</p>
-
-    <button onclick="showPage('page1')">
-      Replay 🔄
-    </button>
-  </div>
-</div>
-
+*{box-sizing:border-box}body{margin:0;background:#090909;color:#fff;font-family:Arial,sans-serif;min-height:100vh;display:flex;justify-content:center;padding:24px 14px}.app{width:min(100%,850px)}h1{font-size:25px;margin:0 0 6px}.sub{color:#aaa;font-size:13px;margin:0 0 20px}.controls{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}.upload,.btn{border:1px solid #555;background:#191919;color:white;border-radius:12px;padding:12px 15px;font-size:14px;cursor:pointer}.upload input{display:none}.btn.primary{background:#f3c5d8;color:#24151c;border:0;font-weight:700}.btn:disabled{opacity:.4;cursor:not-allowed}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:22px;align-items:start}.preview-wrap{display:flex;justify-content:center}.screen{width:min(100%,360px);aspect-ratio:9/16;background:#000;border:1px solid #333;border-radius:22px;overflow:hidden;position:relative;box-shadow:0 15px 60px #000}.screen canvas{width:100%;height:100%;display:block}.side{font-size:13px;color:#c8c8c8;line-height:1.55}.side strong{color:white}.side ol{padding-left:19px}.hint{border-top:1px solid #333;margin-top:16px;padding-top:14px;color:#999}.status{color:#f3c5d8;margin-top:12px;min-height:18px;font-size:12px}#files{display:none}@media(max-width:650px){.workspace{grid-template-columns:1fr}.side{max-width:360px;margin:auto}.screen{width:min(100%,340px)}}
+</style></head>
+<body><main class="app"><h1>✦ 2026 Recap Maker</h1><p class="sub">A little scrapbook of everything that made this year yours.</p>
+<div class="controls"><label class="upload">＋ Add photos & videos<input id="files" type="file" accept="image/*,video/*" multiple></label><button class="btn primary" id="play" disabled>▶ Play recap</button><button class="btn" id="record" disabled>● Export video</button><button class="btn" id="reset">Reset</button></div>
+<div class="workspace"><div class="preview-wrap"><div class="screen"><canvas id="canvas" width="720" height="1280"></canvas></div></div><aside class="side"><strong>How to use</strong><ol><li>Add your 2026 photos and video clips.</li><li>Tap <b>Play recap</b> to preview the edit.</li><li>Tap <b>Export video</b> to record and save it as a WebM video.</li></ol><strong>Included scenes</strong><ul><li>2026 title intro</li><li>Moving scrapbook collage</li><li>Full-screen memory clips</li><li>Soft fade transitions</li><li>End-card outro</li></ul><p class="hint">Tip: choose portrait clips and photos for the best 9:16 result. Export is WebM; you can convert it to MP4 in a video editor if needed.</p><div class="status" id="status">Add at least one photo or video to begin.</div></aside></div></main>
 <script>
-
-// CHANGE YOUR PASSWORD HERE
-const secretPassword = "2209";
-
-function unlock() {
-  const entered =
-    document.getElementById("password").value;
-
-  if (entered === secretPassword) {
-    document.getElementById("error").innerText = "";
-    document.getElementById("password").value = "";
-    showPage("page2");
-  } else {
-    document.getElementById("error").innerText =
-      "Wrong password! Try again cutie 🥺";
-  }
+const canvas=document.getElementById('canvas'),ctx=canvas.getContext('2d'),picker=document.getElementById('files'),playBtn=document.getElementById('play'),recordBtn=document.getElementById('record'),statusEl=document.getElementById('status');
+let items=[],playing=false,raf=0,start=0,recorder=null,chunks=[];const W=720,H=1280,DURATION=26000;
+function roundedRect(c,x,y,w,h,r){c.beginPath();c.roundRect(x,y,w,h,r);c.fill()}
+function fit(src,w,h){let sw=src.videoWidth||src.naturalWidth,sh=src.videoHeight||src.naturalHeight;if(!sw||!sh)return null;let scale=Math.max(w/sw,h/sh),dw=sw*scale,dh=sh*scale;return [ (w-dw)/2,(h-dh)/2,dw,dh ]}
+function drawMedia(item,x,y,w,h,round=18){ctx.save();ctx.beginPath();ctx.roundRect(x,y,w,h,round);ctx.clip();let f=fit(item.el,w,h);if(f)ctx.drawImage(item.el,x+f[0],y+f[1],f[2],f[3]);ctx.restore()}
+function text(t,y,size=48,font='Georgia',color='#fff'){ctx.fillStyle=color;ctx.textAlign='center';ctx.font=`${size}px ${font}`;ctx.fillText(t,W/2,y)}
+function frame(t){ctx.fillStyle='#050505';ctx.fillRect(0,0,W,H);let p=t/DURATION;
+ if(p<.14){ctx.save();ctx.globalAlpha=Math.min(1,p*9);text('THE',510,42,'Georgia');text('2026',620,126,'Arial');text('season',700,54,'cursive');ctx.restore()}
+ else if(p<.52){let imgs=items.filter(a=>a.type==='image');if(!imgs.length)imgs=items;let n=Math.min(12,imgs.length);for(let i=0;i<n;i++){let a=imgs[i%imgs.length],col=i%3,row=Math.floor(i/3),x=30+col*225+(row%2)*18,y=90+row*245,w=195,h=210;ctx.save();ctx.translate(x+w/2,y+h/2);ctx.rotate(((i%3)-1)*.035);ctx.fillStyle='#eee';ctx.fillRect(-w/2-7,-h/2-7,w+14,h+14);drawMedia(a,-w/2,-h/2,w,h,2);ctx.restore()}let v=items.filter(a=>a.type==='video');if(v.length){let a=v[Math.floor(t/1700)%v.length];ctx.fillStyle='#171717';ctx.fillRect(130,430,460,330);drawMedia(a,150,450,420,290,4);ctx.strokeStyle='#aaa';ctx.lineWidth=5;ctx.strokeRect(130,430,460,330)} }
+ else if(p<.84){let media=items[Math.floor((t-DURATION*.52)/2100)%items.length];drawMedia(media,45,105,630,1070,34);ctx.strokeStyle='#aaa';ctx.lineWidth=3;ctx.strokeRect(45,105,630,1070);ctx.fillStyle='#fff';ctx.font='20px Arial';ctx.textAlign='left';ctx.fillText('2026  •  A MEMORY',68,1150)}
+ else{ctx.save();ctx.globalAlpha=Math.min(1,(p-.84)*7);text('And with that,',560,48,'cursive');text('COMES',655,62,'Georgia');text('an END.',735,74,'Georgia');ctx.restore()}
+ // subtle vignette
+ let g=ctx.createRadialGradient(360,640,250,360,640,780);g.addColorStop(0,'#0000');g.addColorStop(1,'#0009');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
 }
-
-function showPage(pageId) {
-  document.querySelectorAll(".page").forEach(page => {
-    page.classList.remove("active");
-  });
-
-  document.getElementById(pageId).classList.add("active");
-}
-
-</script>
-
-</body>
-</html>
+function tick(now){if(!playing)return;let elapsed=now-start;if(elapsed>=DURATION){playing=false;frame(DURATION);playBtn.textContent='▶ Play again';if(recorder&&recorder.state==='recording')recorder.stop();return}frame(elapsed);raf=requestAnimationFrame(tick)}
+function begin(){if(!items.length)return;playing=true;start=performance.now();playBtn.textContent='Ⅱ Playing';tick(start)}
+picker.addEventListener('change',async e=>{for(const f of e.target.files){let url=URL.createObjectURL(f);if(f.type.startsWith('image/')){let el=new Image();el.src=url;await el.decode();items.push({type:'image',el,url,name:f.name})}else if(f.type.startsWith('video/')){let el=document.createElement('video');el.src=url;el.muted=true;el.loop=true;el.playsInline=true;await new Promise(res=>el.onloadeddata=res);items.push({type:'video',el,url,name:f.name})}}playBtn.disabled=recordBtn.disabled=!items.length;statusEl.textContent=`${items.length} memories added. Ready to preview!`;frame(0);picker.value=''});
+playBtn.onclick=()=>{if(playing){playing=false;cancelAnimationFrame(raf);playBtn.textContent='▶ Resume';return}begin()};
+recordBtn.onclick=async()=>{if(!items.length)return;items.filter(a=>a.type==='video').forEach(a=>a.el.play().catch(()=>{}));let stream=canvas.captureStream(30);let mime=MediaRecorder.isTypeSupported('video/webm;codecs=vp9')?'video/webm;codecs=vp9':'video/webm';chunks=[];recorder=new MediaRecorder(stream,{mimeType:mime});recorder.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};recorder.onstop=()=>{let blob=new Blob(chunks,{type:'video/webm'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='my-2026-recap.webm';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000);statusEl.textContent='Your recap video is ready!';items.filter(a=>a.type==='video').forEach(a=>a.el.pause())};recorder.start();recordBtn.disabled=true;statusEl.textContent='Recording your recap… keep this tab open.';begin();recorder.addEventListener('stop',()=>recordBtn.disabled=false,{once:true})};
+document.getElementById('reset').onclick=()=>{playing=false;cancelAnimationFrame(raf);if(recorder&&recorder.state==='recording')recorder.stop();items.forEach(a=>URL.revokeObjectURL(a.url));items=[];playBtn.disabled=recordBtn.disabled=true;playBtn.textContent='▶ Play recap';statusEl.textContent='Add at least one photo or video to begin.';frame(0)};
+frame(0);
+</script></body></html>
